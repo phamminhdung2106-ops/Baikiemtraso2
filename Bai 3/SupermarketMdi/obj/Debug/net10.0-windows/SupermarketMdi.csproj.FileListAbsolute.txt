@@ -1,0 +1,15 @@
+E:\Bai 3\SupermarketMdi\SupermarketMdi\bin\Debug\net10.0-windows\SupermarketMdi.exe
+E:\Bai 3\SupermarketMdi\SupermarketMdi\bin\Debug\net10.0-windows\SupermarketMdi.deps.json
+E:\Bai 3\SupermarketMdi\SupermarketMdi\bin\Debug\net10.0-windows\SupermarketMdi.runtimeconfig.json
+E:\Bai 3\SupermarketMdi\SupermarketMdi\bin\Debug\net10.0-windows\SupermarketMdi.dll
+E:\Bai 3\SupermarketMdi\SupermarketMdi\bin\Debug\net10.0-windows\SupermarketMdi.pdb
+E:\Bai 3\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\SupermarketMdi.GeneratedMSBuildEditorConfig.editorconfig
+E:\Bai 3\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\SupermarketMdi.AssemblyInfoInputs.cache
+E:\Bai 3\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\SupermarketMdi.AssemblyInfo.cs
+E:\Bai 3\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\SupermarketMdi.csproj.CoreCompileInputs.cache
+E:\Bai 3\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\SupermarketMdi.dll
+E:\Bai 3\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\refint\SupermarketMdi.dll
+E:\Bai 3\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\SupermarketMdi.pdb
+E:\Bai 3\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\SupermarketMdi.genruntimeconfig.cache
+E:\Bai 3\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\ref\SupermarketMdi.dll
+E:\Bai 3\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\Supermar.7A36C1F2.Up2Date
