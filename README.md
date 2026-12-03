@@ -4,3 +4,8 @@
 
 ---Bài 2---
 <img width="1477" height="1004" alt="image" src="https://github.com/user-attachments/assets/f18d6d5a-0a1b-457a-a094-08a55766c65d" />
+
+
+---Bài 3---
+<img width="1916" height="1016" alt="image" src="https://github.com/user-attachments/assets/8067eb30-4ef9-47ab-b5c3-5bf759b41105" />
+
